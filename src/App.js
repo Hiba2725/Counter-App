@@ -3,15 +3,12 @@ import React, { useState } from "react";
 import "./App.css";
 
 function App() {
-  // useState to keep track of the count
   const [count, setCount] = useState(0);
 
-  // Increment function
   const increment = () => {
     setCount(count + 1);
   };
 
-  // Decrement function
   const decrement = () => {
     setCount(count - 1);
   };
